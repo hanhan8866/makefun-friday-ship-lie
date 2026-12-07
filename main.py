@@ -8,8 +8,8 @@ newline is added, so the file holds exactly the characters the judge counts.
 import os
 
 FRIDAY_LIE = (
-    "It's just a one-line fix, the tests are green, and if anything breaks, "
-    "nobody's awake on a Saturday to notice anyway."
+    "I called it 'just a quick Friday ship'; the rollback is still "
+    "running on Monday morning."
 )
 
 lie_length = len(FRIDAY_LIE)
